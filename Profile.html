@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nelish Gautam | Profile Page</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header id="top">
+        <h1>NELISH GAUTAM</h1>
+        <p>Computer Engineering Student | Web Developer in Training<br>
+        Welcome to my profile page</p>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#interests">Interests</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="./Images/photo.jpeg" alt="Profile Photo">
+            <p>I'm a computer engineer learning web development.<br>
+            I enjoy programming and web development.</p>
+
+            <p>
+                <a href="https://www.w3schools.com/"
+                target="_blank" rel="noopener">W3Schools</a>
+                is where I learn web development.
+            </p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bachelor (Running)</td>
+                        <td>ACEM</td>
+                        <td>2023 - present</td>
+                    </tr>
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>Bright Future +2</td>
+                        <td>2021 - 2023</td>
+                    </tr>
+                    <tr>
+                        <td>SEE</td>
+                        <td>Bright Future Secondary School</td>
+                        <td>2021</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="interests">
+            <h2>Interests and Goals</h2>
+
+            <div class="parent_interest">
+
+                <div class="child_interest">
+                    <h3>My Hobbies</h3>
+                    <ul>
+                        <li>Technology</li>
+                        <li>Music</li>
+                        <li>Movies</li>
+                        <li>Video games</li>
+                    </ul>
+                </div>
+
+                <div class="child_interest">
+                    <h3>My Goals This Semester</h3>
+                    <ol>
+                        <li>Learn HTML and Web Development</li>
+                        <li>Improve my programming skills</li>
+                        <li>Build my own portfolio website</li>
+                    </ol>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                class="form_field" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email"
+                class="form_field" required>
+                <br><br>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" name="phone" id="phone"
+                pattern="[0-9]{10}" maxlength="10"
+                class="form_field" required>
+                <br><br>
+
+                <fieldset>
+                    <legend>Gender:</legend>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </fieldset>
+                <br><br>
+
+                <label for="program">Program:</label>
+                <select name="program" id="program"
+                class="form_field" required>
+                    <option value="">-- Select --</option>
+                    <option value="Computer Engineering">Computer Engineering</option>
+                    <option value="Civil Engineering">Civil Engineering</option>
+                    <option value="Electrical Engineering">Electrical Engineering</option>
+                </select>
+                <br><br>
+
+                <fieldset>
+                    <legend>Interests:</legend>
+                    <input type="checkbox" id="coding" name="interests" value="Coding">
+                    <label for="coding">Coding</label>
+
+                    <input type="checkbox" id="sports" name="interests" value="Sports">
+                    <label for="sports">Sports</label>
+
+                    <input type="checkbox" id="music" name="interests" value="Music">
+                    <label for="music">Music</label>
+                </fieldset>
+                <br><br>
+
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="message"
+                rows="5" cols="30" class="form_field"></textarea>
+                <br><br>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 NELISH GAUTAM |
+            <a href="#top">Back to top</a>
+        </p>
+    </footer>
+
+</body>
+</html>
