@@ -1,0 +1,153 @@
+/* applied to all elements */
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;   /* fallbacks */
+    line-height: 1.6;
+    background-color:rgb(207, 199, 199);
+    color: rgb(68, 59, 39);   
+
+    margin: 0;
+}
+
+h1,h2,h3{
+    color: rgb(45, 45, 86);
+}
+
+header{
+    background-color: rgb(27, 27, 75);
+    text-align: center;
+    padding: 30px;
+    color: white;
+}
+
+
+/* h1 larger than h2 */
+h1{
+    color: white;
+    font-size: 35px;
+}
+h2{
+    font-size: 28px;
+}
+
+
+/* centered nav with gap */
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    padding: 3px 10px;
+}
+
+nav a:hover{
+    color: rgb(102, 102, 158);
+    background-color: rgb(32, 32, 106);
+    border-radius: 10px;
+}
+
+main{
+    max-width: 1000px;
+    /* Limits the main content width and keeps it centered */
+    
+    margin: 30px auto;
+    /* 30px margin at the top and bottom.
+    Auto automatically distributes the remaining horizontal space equally on both sides. */
+
+    width: 100%;
+    /* Main use the available width on smaller screens while respecting the 1000px limit. */
+}
+
+main section{
+    background-color: white;
+    border: 1px solid rgb(27, 27, 75);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+main section:hover{
+    border-color: purple;
+}
+
+#about img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;  /* Fills the image area without stretching it */
+}
+
+.parent_interest{
+    display: flex;
+
+    /* Allows the boxes to move to the next line when space is limited */
+    flex-wrap: wrap;
+
+    gap: 20px;
+    
+}
+
+.child_interest{
+    /* Allows each child box to grow and shrink, with a minimum basis of 300px */
+    flex: 1 1 300px;
+}
+
+#education table{
+    width: 100%; 
+    border-collapse: collapse; /* doesn't show double borders*/
+}
+
+#education th,
+#education td{
+    border: 1px solid gray;
+    padding: 12px;
+    text-align: left;
+}
+
+#education th{
+    background-color: rgb(27, 27, 75);
+    color: white;
+}
+
+.form_field{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.form_field:focus{
+    outline: none;
+    /* Removes the browser's default focus outline. */
+    
+    border-color: rgb(27, 27, 75);
+    box-shadow: 0 0 5px rgb(27, 27, 75); /* Creates a soft glow around the input field */
+}
+
+#contact button{
+    background-color: rgb(27, 27, 75);
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+
+    /* Changes the mouse cursor to a hand when hovering over the button */
+    cursor: pointer;
+}
+
+#contact button:hover{
+    background-color: rgb(102, 102, 158);
+}
+
+footer{
+    text-align: center;
+}
